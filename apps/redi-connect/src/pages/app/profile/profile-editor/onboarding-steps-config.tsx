@@ -107,23 +107,15 @@ export const ONBOARDING_STEPS = [
             </a>
             . If you have questions, please check our{' '}
             <a href="/faq" target="_blank" rel="noreferrer">
-              FAQ
+              FAQ{' '}
             </a>
             {locationDetails.menteeSupportCalendarUrl ? (
               <>
-                ,{' '}
+                or{' '}
                 <a href={`mailto:${locationDetails.contactEmail}`}>
                   contact us
-                </a>{' '}
-                or{' '}
-                <a
-                  href={locationDetails.menteeSupportCalendarUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  book a call
-                </a>{' '}
-                with our Mentorship Program Manager.
+                </a>
+                .
               </>
             ) : (
               <>

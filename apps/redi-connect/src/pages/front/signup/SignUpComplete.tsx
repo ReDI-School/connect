@@ -59,8 +59,8 @@ export default function SignUpComplete() {
                   </p>
                   <p style={{ textAlign: 'justify' }}>
                     After sending your profile for review and having an
-                    onboarding call with our Mentorship Program Manager, your
-                    profile will become visible to mentees.
+                    onboarding call with one of our team members, your profile
+                    will become visible to mentees.
                   </p>
                 </>
               ))}

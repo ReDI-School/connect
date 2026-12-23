@@ -26,19 +26,12 @@
               target="_blank"
               rel="noreferrer"
               >FAQ</a
-            >,
+            >
+            or
             <a href="mailto:career@redi-school.org" class="text-link">
               contact us</a
             >
-            or
-            <a
-              href="https://calendar.app.google/DbLSQB1husWutsCc6"
-              target="_blank"
-              rel="noreferrer"
-              class="text-link"
-              >book a call</a
-            >
-            with our Mentorship Program Manager.</mj-text
+            .</mj-text
           >
           <mj-button
             href="${loginPageUrl}"

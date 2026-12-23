@@ -39,7 +39,7 @@ const GERMANY_CONNECT_LOCATION_DETAILS: RediConnectLocationDetails = {
   senderEmail: 'career@redi-school.org',
   contactEmail: 'career@redi-school.org',
   websiteUrl: 'https://www.redi-school.org/',
-  mentorOnboardingCalendarUrl: 'https://calendar.app.google/9rdEH1MKqz3VqGoj6',
+  mentorOnboardingCalendarUrl: 'https://calendar.app.google/CKHsgXQZJiiZprkn8',
   menteeSupportCalendarUrl: 'https://calendar.app.google/DbLSQB1husWutsCc6',
 }
 
